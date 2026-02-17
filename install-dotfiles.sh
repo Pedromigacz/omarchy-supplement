@@ -25,8 +25,7 @@ fi
 # Check if the clone was successful
 if [ $? -eq 0 ]; then
   echo "removing old configs"
-  rm -rf ~/.config/ghostty/config/ ~/.config/nvim/ ~/.local/share/nvim/ ~/.cache/nvim/
-
+  rm -rf ~/.config/nvim ~/.local/share/nvim/ ~/.cache/nvim/ ~/.config/ghostty/config
   cd "$REPO_NAME"
   stow ghostty
   stow nvim
