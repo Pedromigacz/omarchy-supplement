@@ -29,7 +29,10 @@ if [ $? -eq 0 ]; then
   cd "$REPO_NAME"
   stow ghostty
   stow nvim
-  echo "Successfully stowed ghostty and nvim"
+  stow tmux
+  stow zshrc
+  stow starship
+  echo "Successfully stowed ghostty, nvim, tmux, zshrc and starship"
 else
   echo "Failed to clone the repository."
   exit 1
